@@ -3,11 +3,8 @@
 Podcast etudiant. Un episode par mois.
 
 TP machine Git et GitHub
-Etudiant :
+Etudiant : Valentin Flament
 
 ## Présentation du projet
 
-Le Micro de la Promo est un podcast étudiant.
-
-Chaque épisode permet de découvrir les parcours,
-les expériences et les projets des étudiants.
+Un podcast fait par les etudiants, pour les etudiants. Un episode par mois.
